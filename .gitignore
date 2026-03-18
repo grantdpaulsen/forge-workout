@@ -5,3 +5,4 @@ dist
 .DS_Store
 .claude
 App_files.zip
+src/generateExercises.cjs
